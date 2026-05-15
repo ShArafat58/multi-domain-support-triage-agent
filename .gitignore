@@ -31,3 +31,17 @@ data/index/
 data/embeddings/
 *.sqlite
 *.db
+# Challenge specific - exclude these
+data/
+support_issues/
+*.zip
+*.csv
+log.txt
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+# Actual support tickets folder name
+support_tickets/
